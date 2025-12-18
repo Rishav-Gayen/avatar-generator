@@ -9,7 +9,7 @@ This project intentionally demonstrates **advanced frontend platform knowledge**
 ## Live Demo
 
 🔗 **Live URL:**  
-https://<your-username>.github.io/<your-repo-name>/
+https://rishav-gayen.github.io/avatar-generator/
 
 ---
 
